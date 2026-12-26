@@ -2,56 +2,161 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GitHub Stats Editor</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>GitHub stats card editor · Card Studio</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%236844e6'/%3E%3Cpath d='M9 23v-7m7 7V9m7 14V12' stroke='white' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
     <link rel="stylesheet" href="styles.css">
+    <script defer src="github.js"></script>
+    <script defer src="cards.js"></script>
+    <script defer src="snapshot.js"></script>
+    <script defer src="script.js"></script>
 </head>
 <body>
-    <div class="container">
-        <h1>GitHub Stats Card Editor</h1>
-        <form id="statsForm">
-            <div class="form-group">
-                <label for="username">GitHub Username:</label>
-                <input type="text" id="username" name="username" value="DavidKozdra">
+    <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <symbol id="refresh" viewBox="0 0 24 24"><path d="M20 10a8 8 0 1 0-1 7M20 4v6h-6"/></symbol>
+        <symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.3"/></symbol>
+        <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+        <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5V4q0-1-2-1H5Q3 3 3 5v9q0 2 2 2"/></symbol>
+        <symbol id="check" viewBox="0 0 24 24"><path d="m5 12 4 4 10-10"/></symbol>
+        <symbol id="code" viewBox="0 0 24 24"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16"/></symbol>
+        <symbol id="chart" viewBox="0 0 24 24"><path d="M5 20v-7m7 7V4m7 16V9" stroke-width="3"/></symbol>
+        <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v3q0 2 2 2h12q2 0 2-2v-3"/></symbol>
+        <symbol id="sliders" viewBox="0 0 24 24"><path d="M3 7h3m5 0h10M3 17h10m5 0h3"/><circle cx="8.5" cy="7" r="2.5"/><circle cx="15.5" cy="17" r="2.5"/></symbol>
+        <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    </svg>
+    <header class="topbar">
+        <div class="wrap">
+            <div class="brand">
+                <svg width="38" height="38" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+                    <rect x="2" y="7" width="30" height="24" rx="6" fill="#b6a6ff" transform="rotate(-13 17 19)"/>
+                    <rect x="7" y="11" width="31" height="24" rx="6" fill="#6844e6"/>
+                    <path d="M16 27v-5m6 5V17m6 10v-8" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+                </svg>
+                Card Studio
             </div>
-            <div class="form-group">
-                <label for="theme">Theme:</label>
-                <select id="theme" name="theme">
-                    <option value="dark">Dark</option>
-                    <option value="radical">Radical</option>
-                    <option value="tokyonight">Tokyo Night</option>
-                    <option value="gruvbox">Gruvbox</option>
-                    <option value="prussian">Prussian</option>
-                    <option value="monokai">Monokai</option>
-                </select>
-            </div>
-            <div class="form-group">
-                <label for="title_color">Title Color (Hex):</label>
-                <input type="color" id="title_color" name="title_color" value="#ff79c6">
-            </div>
-            <div class="form-group">
-                <label for="icon_color">Icon Color (Hex):</label>
-                <input type="color" id="icon_color" name="icon_color" value="#ffb86c">
-            </div>
-            <div class="form-group">
-                <label for="bg_color">Background Color (Hex):</label>
-                <input type="color" id="bg_color" name="bg_color" value="#282a36">
-            </div>
-            <div class="form-group">
-                <label for="show_icons">Show Icons:</label>
-                <input type="checkbox" id="show_icons" name="show_icons" checked>
-            </div>
-            <div class="form-group">
-                <button type="button" id="generate">Generate Card</button>
-            </div>
-        </form>
-        <h2>Generated Stats Card:</h2>
-        <div id="statsPreview">
-            <img id="statsCard" src="" alt="GitHub Stats Card">
+            <button type="button" id="about" class="quiet">
+                <svg aria-hidden="true"><use href="#info"/></svg>How it works
+            </button>
         </div>
-        <h3>Markdown Code:</h3>
-        <textarea id="markdownCode" readonly></textarea>
-    </div>
-    <script src="script.js"></script>
+    </header>
+
+    <main class="wrap">
+        <h1>GitHub stats card editor</h1>
+        <noscript>Enable JavaScript to load your public GitHub data and preview cards.</noscript>
+        <div class="editor">
+            <form id="statsForm" class="panel" novalidate>
+                <div class="row settings-head">
+                    <h2><svg aria-hidden="true"><use href="#sliders"/></svg>Customize</h2>
+                    <button id="reset" type="button" class="quiet" title="Restore the default style">
+                        <svg aria-hidden="true"><use href="#refresh"/></svg>Reset
+                    </button>
+                </div>
+
+                <div class="account">
+                    <label for="username">GitHub username</label>
+                    <div class="username">
+                        <span aria-hidden="true">@</span>
+                        <input id="username" name="username" type="text" value="DavidKozdra" required
+                               autocomplete="off" autocapitalize="off" spellcheck="false" aria-describedby="accountMessage">
+                        <button id="generate" type="submit" aria-label="Refresh GitHub data" title="Refresh GitHub data">
+                            <svg aria-hidden="true"><use href="#refresh"/></svg>
+                        </button>
+                    </div>
+                    <p id="accountMessage" role="status"></p>
+                </div>
+
+                <fieldset id="theme">
+                    <legend>Theme</legend>
+                    <div id="palettes"></div>
+                </fieldset>
+                <fieldset id="colors">
+                    <legend>Colors</legend>
+                    <div class="color-grid">
+                        <div><label for="title_color">Title</label>
+                            <span class="color-field"><input type="color" id="title_color" data-key="title">
+                                <input type="text" aria-label="Title hex" maxlength="7" spellcheck="false"></span>
+                        </div>
+                        <div><label for="icon_color">Icons</label>
+                            <span class="color-field"><input type="color" id="icon_color" data-key="icon">
+                                <input type="text" aria-label="Icon hex" maxlength="7" spellcheck="false"></span>
+                        </div>
+                        <div><label for="text_color">Text</label>
+                            <span class="color-field"><input type="color" id="text_color" data-key="text">
+                                <input type="text" aria-label="Text hex" maxlength="7" spellcheck="false"></span>
+                        </div>
+                        <div><label for="bg_color">Background</label>
+                            <span class="color-field"><input type="color" id="bg_color" data-key="bg">
+                                <input type="text" aria-label="Background hex" maxlength="7" spellcheck="false"></span>
+                        </div>
+                    </div>
+                    <p id="colorMessage" role="status"></p>
+                </fieldset>
+                <label class="row switch">Show icons
+                    <input type="checkbox" id="show_icons" role="switch" checked>
+                </label>
+            </form>
+
+            <div class="output">
+                <section class="panel preview" aria-label="Card preview">
+                    <div class="row preview-head">
+                        <div class="tabs" role="group" aria-label="Card type">
+                            <button type="button" data-card="stats" aria-pressed="true">
+                                <svg aria-hidden="true"><use href="#chart"/></svg>Stats
+                            </button>
+                            <button type="button" data-card="languages" aria-pressed="false">
+                                <svg aria-hidden="true"><use href="#code"/></svg>Languages
+                            </button>
+                        </div>
+                        <button type="button" class="primary" id="save" disabled aria-label="Download SVG">
+                            <svg aria-hidden="true"><use href="#download"/></svg><span>Download SVG</span>
+                        </button>
+                    </div>
+                    <div id="statsPreview">
+                        <img id="statsCard" width="560" height="285" hidden alt="">
+                        <p id="empty">Loading GitHub data…</p>
+                    </div>
+                    <div class="row preview-foot">
+                        <span id="status" role="status"></span>
+                        <button type="button" id="details" class="quiet" disabled>
+                            View data<svg aria-hidden="true"><use href="#arrow"/></svg>
+                        </button>
+                    </div>
+                </section>
+                <section class="panel export" aria-label="Markdown export">
+                    <div class="row">
+                        <h2><svg aria-hidden="true"><use href="#code"/></svg>README Markdown</h2>
+                        <div class="actions">
+                            <select id="format" aria-label="Markdown format">
+                                <option value="markdown">Image link</option>
+                                <option value="text">Text only</option>
+                            </select>
+                            <button id="copyCode" type="button" aria-live="polite" disabled>
+                                <svg aria-hidden="true"><use href="#copy"/></svg><span>Copy</span>
+                            </button>
+                        </div>
+                    </div>
+                    <textarea id="markdownCode" aria-label="Generated Markdown" readonly spellcheck="false"
+                              placeholder="Load a GitHub account to generate Markdown."></textarea>
+                    <p id="instructions" role="status"></p>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <dialog id="guide" aria-labelledby="guideTitle">
+        <div class="row">
+            <h2 id="guideTitle">How it works</h2>
+            <form method="dialog"><button class="quiet" aria-label="Close"><svg aria-hidden="true"><use href="#close"/></svg></button></form>
+        </div>
+        <div id="help">
+            <p>Enter a username and press Enter to load public GitHub data. Choose a card and customize its appearance. Style changes don’t use API requests.</p>
+            <p>Download the SVG, save it beside your README with its original filename, and paste the image link. Choose <strong>Text only</strong> to skip the download.</p>
+            <p>Downloads and text are dated snapshots. To update your README, refresh the account and replace the SVG or text.</p>
+            <p id="serverHelp">If your browser blocks GitHub searches, run <code>node server.js</code> in the project folder and open <a href="http://127.0.0.1:4173/">the local editor</a>.</p>
+            <h3>What the cards count</h3>
+        </div>
+        <p id="asOf"></p>
+        <dl id="sources"></dl>
+    </dialog>
 </body>
 </html>

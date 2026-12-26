@@ -2,9 +2,10 @@
 # **Shalom**, **Hello** and **Salutations**, I’m **David Kozdra** 👋
 
 A Central Florida–based Full Stack Software Engineer with over 5 years of professional experience.  
-I build web applications, mobile apps, PWAs, and backend data-aggregation platforms or just about anything needed to **empower organizations to succeed**.
+I build web applications, mobile apps, PWAs, and backend data-aggregation platforms I use code to **empower organizations to succeed**.
 
 # Skills
+
 
 ![alt text](folder.png) ![alt text](JavaScript.png) ![alt text](Python.png) ![alt text](html.png) ![alt text](csharp.png) ![alt text](css.png) ![alt text](TypeScript.png)
 
@@ -13,9 +14,8 @@ I build web applications, mobile apps, PWAs, and backend data-aggregation platfo
 ---
 
 ## 🚧 Current Focus / Goals
-
-- Building games, small extention projects and anything I have time for. 
-- Building Cool things for Meta through Cognara.io
+- Developing the **Gitpulse** Chrome extension — [Install on Chrome Web Store](https://chromewebstore.google.com/detail/gitpulse/fiamhceclfnbckgpnmpkhldgbdhiamhg) . 
+- Building Cool things for Meta through Cognara.AI
 
 ---
 
@@ -26,25 +26,25 @@ I build web applications, mobile apps, PWAs, and backend data-aggregation platfo
 **Highlight:** Served 20,000+ visits , tons of compliments from other devs  
 
 ### 📈 [Real-Time Stock Portal](https://redchip.com/stocks)  
-**Tech:** PHP · Python · Flask · Docker · GraphQL · React
+**Tech:** PHP · Python · Flask · Docker  
 **Highlight:** Processes 5,000 Individual Stock Updates , Custom Filters and More
 
 ### 🤖 [RedChat AI SEC Summarizer](https://red.chat)  
 **Tech:** React · AWS · FastAPI · LLMs and NLP · LangChain · RAG
-**Highlight:** 24/7 summarization of all new SEC filings documents and news 20,000 + installs on google play and IOS
+**Highlight:** 24/7 summarization of all new SEC filings documents and news 10,000 + installs on google play
 
 ### 📱 Promo Mobile App  
 **Tech:** React Native · Node.js · MongoDB  
 **Highlight:** 4.8★ average rating on iOS & Android  
 
+---
+
 ## 📊 GitHub Stats
 
-![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DavidKozdra&theme=radical)
+![David Kozdra's GitHub Stats](https://github-readme-stats.vercel.app/api?username=DavidKozdra&show_icons=true&theme=radical&hide_border=false&hide_rank=false&card_width=500&line_height=30&title_color=ff79c6&icon_color=ffb86c&text_color=f8f8f2&bg_color=282a36&ring_color=bd93f9&border_color=6272a4&rank_icon=github)     ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=DavidKozdra&layout=compact&theme=radical&hide_border=false)
 
-![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=DavidKozdra&theme=radical)
-![](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=DavidKozdra&theme=radical)
-![](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=DavidKozdra&theme=radical)
-![](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=DavidKozdra&theme=radical&utcOffset=-4)
+
+---
 
 ## 📫 Connect With Me
 
