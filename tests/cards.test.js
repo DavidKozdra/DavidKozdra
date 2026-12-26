@@ -2,8 +2,28 @@
 
 const test = require("node:test");
 const assert = require("node:assert/strict");
+const { readFileSync } = require("node:fs");
+const { join } = require("node:path");
 const GitHub = require("../github.js");
 const Cards = require("../cards.js");
+
+test("the README embeds both local cards from the complete editor snapshot", () => {
+    const profile = require("../snapshot.js");
+    const read = name => readFileSync(join(__dirname, "..", name), "utf8");
+    const section = read("README.md").split("## 📊 GitHub Stats")[1].split("---")[0];
+    const images = [...section.matchAll(/!\[[^\]]+\]\(([^)]+)\)/g)].map(match => match[1]);
+    const cards = [
+        Cards.render(profile, "stats", Cards.themes.dark, true),
+        Cards.render(profile, "languages", Cards.themes.radical, true),
+    ];
+    assert.equal(profile.warning, undefined);
+    assert.deepEqual(images, cards.map(card => "./" + card.filename));
+    for (const card of cards) {
+        const svg = read(card.filename).trimEnd();
+        assert.equal(svg, card.svg);
+        assert.doesNotMatch(svg, /<script\b|<image\b|\bhref=|url\(/i);
+    }
+});
 
 const repo = (id, options = {}) => ({
     id, owner: { id: 12 }, fork: false, private: false, language: "JavaScript", stargazers_count: 1, ...options,

@@ -29,5 +29,10 @@ requests opened by the account and [commits attributed to the author on default 
 These are indexed totals. They may differ from a contribution calendar that includes private activity.
 Unavailable counts are omitted. A saved snapshot is labeled with its date.
 
-Run `node --test` for the offline regression tests. Run `node refresh-snapshot.js` to update
-the bundled DavidKozdra example after a complete lookup. Restart the local server to load the updated file.
+## Refresh this profile
+
+Run `node refresh-snapshot.js` to update `DavidKozdra-stats.svg`, `DavidKozdra-languages.svg`
+and `snapshot.js` together. The README uses these local images so it can display the last
+complete snapshot even when a card service is offline. A failed or incomplete GitHub lookup
+leaves the previous files in place. Run `node --test` to check the images and their README links.
+Restart the local server to load the updated offline example.

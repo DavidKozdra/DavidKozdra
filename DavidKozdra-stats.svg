@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="285" viewBox="0 0 560 285" role="img" aria-labelledby="title desc">
+  <title id="title">Public GitHub stats · DavidKozdra</title>
+  <desc id="desc">Public GitHub stats for DavidKozdra on Dec 26, 2026. Public repos 31, Originals 27, Forks 4, Stars on original repos 14, Default branch commits 3,201, Pull requests opened 52, Issues opened 94, Followers 18.</desc>
+  <rect width="560" height="285" rx="18" fill="#282a36"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" fill="#f8f8f2">
+  <path transform="translate(26 23) scale(1.0833333333333333)" d="M9 22v-3.8c-4.1 1.4-4.1-2.1-6-2.6m12 6.4v-4.1a3.6 3.6 0 0 0-1-2.7c3.3-.4 6.8-1.6 6.8-7a5.4 5.4 0 0 0-1.4-3.7A5 5 0 0 0 19.3 1S18 1 15.5 2.4a13 13 0 0 0-7 0C6 1 4.7 1 4.7 1a5 5 0 0 0-.1 3.5 5.4 5.4 0 0 0-1.4 3.7c0 5.4 3.5 6.6 6.8 7a3.6 3.6 0 0 0-1 2.7V22" fill="none" stroke="#ff79c6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="64" y="43" fill="#ff79c6" font-weight="700" font-size="21" >DavidKozdra</text>
+  <text x="532" y="42" text-anchor="end" opacity=".8" font-size="14">Public data · Dec 26, 2026</text>
+  <path d="M28 69H532M329 94V257" stroke="#f8f8f2" opacity=".15"/>
+  <path transform="translate(28 91) scale(0.8333333333333334)" d="m12 2 3 6.4 7 1-5 5 .9 7-5.9-3.3-6.1 3.3 1.1-7-5-5 7-1Z" fill="none" stroke="#ffb86c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="61" y="106" font-size="15" >Stars on original repos</text>
+  <text x="305" y="107" font-size="17" text-anchor="end" font-weight="700">14</text>
+  <path transform="translate(28 128) scale(0.8333333333333334)" d="M2 12h5m10 0h5m-5 0a5 5 0 1 1-10 0 5 5 0 1 1 10 0" fill="none" stroke="#ffb86c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="61" y="143" font-size="15" >Default branch commits</text>
+  <text x="305" y="144" font-size="17" text-anchor="end" font-weight="700">3,201</text>
+  <path transform="translate(28 165) scale(0.8333333333333334)" d="M5 8v8m3 3a3 3 0 1 1-6 0 3 3 0 1 1 6 0M8 5a3 3 0 1 1-6 0 3 3 0 1 1 6 0m14 14a3 3 0 1 1-6 0 3 3 0 1 1 6 0M19 16V9q0-4-4-4h-3m3-3-3 3 3 3" fill="none" stroke="#ffb86c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="61" y="180" font-size="15" >Pull requests opened</text>
+  <text x="305" y="181" font-size="17" text-anchor="end" font-weight="700">52</text>
+  <path transform="translate(28 202) scale(0.8333333333333334)" d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M12 10v4m-2-2h4" fill="none" stroke="#ffb86c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="61" y="217" font-size="15" >Issues opened</text>
+  <text x="305" y="218" font-size="17" text-anchor="end" font-weight="700">94</text>
+  <path transform="translate(28 239) scale(0.8333333333333334)" d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M13 7a4 4 0 1 1-8 0 4 4 0 1 1 8 0m4-4a4 4 0 0 1 0 8m5 10v-2a4 4 0 0 0-3-3.9" fill="none" stroke="#ffb86c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="61" y="254" font-size="15" >Followers</text>
+  <text x="305" y="255" font-size="17" text-anchor="end" font-weight="700">18</text>
+  <g transform="translate(439 157)">
+    <g fill="none" stroke-width="14" transform="rotate(-90)">
+      <circle r="58" stroke="#f8f8f2" opacity=".12"/>
+      <circle r="58" stroke="#ffb86c" stroke-dasharray="317.402199711072 364.424747816416" stroke-dashoffset="-0"/>
+      <circle r="58" stroke="#bd93f9" stroke-dasharray="47.022548105344 364.424747816416" stroke-dashoffset="-317.402199711072"/>
+    </g>
+    <g text-anchor="middle">
+      <text y="4" font-weight="700" font-size="35" fill="#ff79c6">31</text>
+      <text y="25" font-size="13" opacity=".85">Public repos</text>
+    </g>
+  </g>
+  <g font-size="13"><circle cx="354" cy="249" r="5" fill="#ffb86c"/>
+  <text x="365" y="254">27 originals</text>
+  <circle cx="466" cy="249" r="5" fill="#bd93f9"/>
+  <text x="477" y="254">4 forks</text></g>
+  </g>
+</svg>

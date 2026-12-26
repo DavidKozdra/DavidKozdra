@@ -41,8 +41,9 @@ I build web applications, mobile apps, PWAs, and backend data-aggregation platfo
 
 ## 📊 GitHub Stats
 
-![David Kozdra's GitHub Stats](https://github-readme-stats.vercel.app/api?username=DavidKozdra&show_icons=true&theme=radical&hide_border=false&hide_rank=false&card_width=500&line_height=30&title_color=ff79c6&icon_color=ffb86c&text_color=f8f8f2&bg_color=282a36&ring_color=bd93f9&border_color=6272a4&rank_icon=github)     ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=DavidKozdra&layout=compact&theme=radical&hide_border=false)
+![David Kozdra's public GitHub stats](./DavidKozdra-stats.svg)
 
+![David Kozdra's public non-fork repositories by primary language](./DavidKozdra-languages.svg)
 
 ---
 

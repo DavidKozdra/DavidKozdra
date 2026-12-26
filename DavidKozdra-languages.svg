@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="285" viewBox="0 0 560 285" role="img" aria-labelledby="title desc">
+  <title id="title">Public repos by primary language · DavidKozdra</title>
+  <desc id="desc">Public repos by primary language for DavidKozdra on Dec 26, 2026. Non-fork repos 27, JavaScript 12, HTML 6, PHP 4, C# 3, Shell 1, Unclassified 1.</desc>
+  <rect width="560" height="285" rx="18" fill="#141321"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" fill="#a9fef7">
+  <path transform="translate(26 23) scale(1.0833333333333333)" d="M9 22v-3.8c-4.1 1.4-4.1-2.1-6-2.6m12 6.4v-4.1a3.6 3.6 0 0 0-1-2.7c3.3-.4 6.8-1.6 6.8-7a5.4 5.4 0 0 0-1.4-3.7A5 5 0 0 0 19.3 1S18 1 15.5 2.4a13 13 0 0 0-7 0C6 1 4.7 1 4.7 1a5 5 0 0 0-.1 3.5 5.4 5.4 0 0 0-1.4 3.7c0 5.4 3.5 6.6 6.8 7a3.6 3.6 0 0 0-1 2.7V22" fill="none" stroke="#ff4284" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="64" y="43" fill="#ff4284" font-weight="700" font-size="21" >DavidKozdra</text>
+  <text x="532" y="42" text-anchor="end" opacity=".8" font-size="14">Public data · Dec 26, 2026</text>
+  <path d="M28 69H532M329 94V257" stroke="#a9fef7" opacity=".15"/>
+  <circle cx="37" cy="97.5" r="6" fill="#f8d847"/>
+  <text x="61" y="102.5" font-size="15" >JavaScript</text>
+  <text x="305" y="103.5" font-size="17" text-anchor="end" font-weight="700">12</text>
+  <circle cx="37" cy="128.5" r="6" fill="#ff4284"/>
+  <text x="61" y="133.5" font-size="15" >HTML</text>
+  <text x="305" y="134.5" font-size="17" text-anchor="end" font-weight="700">6</text>
+  <circle cx="37" cy="159.5" r="6" fill="#f5b662"/>
+  <text x="61" y="164.5" font-size="15" >PHP</text>
+  <text x="305" y="165.5" font-size="17" text-anchor="end" font-weight="700">4</text>
+  <circle cx="37" cy="190.5" r="6" fill="#f380a6"/>
+  <text x="61" y="195.5" font-size="15" >C#</text>
+  <text x="305" y="196.5" font-size="17" text-anchor="end" font-weight="700">3</text>
+  <circle cx="37" cy="221.5" r="6" fill="#7ca7ff"/>
+  <text x="61" y="226.5" font-size="15" >Shell</text>
+  <text x="305" y="227.5" font-size="17" text-anchor="end" font-weight="700">1</text>
+  <circle cx="37" cy="252.5" r="6" fill="#a0abbc"/>
+  <text x="61" y="257.5" font-size="15" >Unclassified</text>
+  <text x="305" y="258.5" font-size="17" text-anchor="end" font-weight="700">1</text>
+  <g transform="translate(439 157)">
+    <g fill="none" stroke-width="14" transform="rotate(-90)">
+      <circle r="58" stroke="#a9fef7" opacity=".12"/>
+      <circle r="58" stroke="#f8d847" stroke-dasharray="161.96655458507377 364.424747816416" stroke-dashoffset="-0"/>
+      <circle r="58" stroke="#ff4284" stroke-dasharray="80.98327729253688 364.424747816416" stroke-dashoffset="-161.96655458507377"/>
+      <circle r="58" stroke="#f5b662" stroke-dasharray="53.98885152835793 364.424747816416" stroke-dashoffset="-242.94983187761065"/>
+      <circle r="58" stroke="#f380a6" stroke-dasharray="40.49163864626844 364.424747816416" stroke-dashoffset="-296.93868340596856"/>
+      <circle r="58" stroke="#7ca7ff" stroke-dasharray="13.497212882089482 364.424747816416" stroke-dashoffset="-337.430322052237"/>
+      <circle r="58" stroke="#a0abbc" stroke-dasharray="13.497212882089482 364.424747816416" stroke-dashoffset="-350.92753493432645"/>
+    </g>
+    <g text-anchor="middle">
+      <text y="4" font-weight="700" font-size="35" fill="#ff4284">27</text>
+      <text y="25" font-size="13" opacity=".85">Non-forks</text>
+    </g>
+  </g>
+  <g font-size="13"><text x="439" y="254" text-anchor="middle">By primary language</text></g>
+  </g>
+</svg>
